@@ -3,7 +3,7 @@
 
 Turn off your chromebook and boot into your Ubuntu Live USB, select the `Try Ubuntu` option. It can take a while for the Live USB to load after this, so just give it some time.
 
-NOTE: The trackpad will not work during install, it will be much easier to use an external mouse. If you don’t have a mouse you will still be able to navigate without one. Here are the controls you need to know:((
+** NOTE: The trackpad will not work during install, it will be much easier to use an external mouse. If you don’t have a mouse you will still be able to navigate without one. Here are the controls you need to know: **
 
 SEARCH KEY: Opens up the application search, type in the name of an application, hit tab, select it with the arrow keys and hit enter.
 
