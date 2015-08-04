@@ -79,7 +79,7 @@ You should now see this prompt:
 
 enter:
 
-    cd ~Downloads
+    cd ~/Downloads
 
 You should see the prompt:
 `Chronos@localhost ~/Downloads $ `
