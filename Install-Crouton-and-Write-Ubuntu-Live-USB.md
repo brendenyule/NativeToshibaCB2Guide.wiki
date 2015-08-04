@@ -21,5 +21,3 @@ Your password will be the same one you just created.
 when installation is complete enter:
 `sudo gparted`
 to start gparted.
-
-![](https://drive.google.com/open?id=0Bz-S_fzW-skmUjJjemo4SmxXVFk)
