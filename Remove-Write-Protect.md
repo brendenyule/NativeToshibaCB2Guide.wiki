@@ -98,18 +98,18 @@ enter:
 you should see a couple of lines of output ending with the line:
 `SUCESS`
 
+Make a backup of your current bios, enter:
+
+    flashrom -r bios.bin
+
 Switch back to Chrome using `ctrl+alt+left_arrow(f1)`
+
+Go into your downloads folder, backup the file called `bios.bin` to your google drive.
 
 Press `ctrl+alt+t` to bring up a crosh shell.
 Enter:
 
     shell
-
-Make a backup of your current bios, enter:
-    flashrom -r bios.bin
-Go into your downloads folder, backup the file called `bios.bin` to your google drive.
-
-Go back to the Crosh window you were just working in.
 
 Then enter:
 
