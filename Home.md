@@ -22,11 +22,12 @@ The bad:
 * Need to have a USB connected on every boot
 * I don't have audio working yet, it is supposed to be a simple fix though. I messaged some people and hopefully they get back soon. Should be some simple commands to fix it, I will look into it after I complete this tutorial. Expect updates!
 
-### DISCLAIMER: Everything described here is risky, I am not responsible for whatever happens!!
+### DISCLAIMERS: 
+**Everything described here is risky, I am not responsible for whatever happens!!**
 
-### If you flash SeaBIOS you will not be able to run ChromeOS again until you reflash your original BIOS.
+**If you flash SeaBIOS you will not be able to run ChromeOS again until you reflash your original BIOS.**
 
-### Some USB Drives might not work for booting, have a backup plan!!
+**Some USB Drives might not work for booting, have a backup plan!!**
 
 This tutorial is long, but it is very easy. I would say you could probably finish the whole process in an hour or two. Faster if you are quick, and even faster if you already have some of these steps completed.
 
