@@ -83,4 +83,4 @@ Your window should look this now, except `Drive` should be the partition you wro
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-27-00.png)
 You should now see this window, wait for download and installation to complete!
 
-![Proceed to step 2](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Remove-Write-Protect)
+[Proceed to step 2](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Remove-Write-Protect)
