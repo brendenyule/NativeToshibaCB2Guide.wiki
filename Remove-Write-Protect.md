@@ -53,7 +53,7 @@ Place the bottom cover back on the Chromebook. Make sure you insert it from the 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2965.JPG)
 Reinsert all 10 screws.
 
-![](![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG))
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG)
 Replace the feet.
 
 Congratulations!! The hardest part of the whole Tutorial is now out of the way!
