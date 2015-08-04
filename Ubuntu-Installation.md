@@ -1,9 +1,9 @@
 ***BEFORE YOU CONTINUE***
-When you restart your computer you will be prompted to hit `esc` and then boot into your Ubuntu Live USB. Select the `Try Ubuntu` option if you want to be able to access the internet to bring up this guide on your chromebook while you are installing.
+**When you restart your computer you will be prompted to hit `esc` and then boot into your Ubuntu Live USB. Select the `Try Ubuntu` option if you want to be able to access the internet to bring up this guide on your chromebook while you are installing.**
 
 Turn off your chromebook and boot into your Ubuntu Live USB, select the `Try Ubuntu` option. It can take a while for the Live USB to load after this, so just give it some time.
 
-NOTE: The trackpad will not work during install, it will be much easier to use an external mouse. If you don’t have a mouse you will still be able to navigate without one. Here are the controls you need to know:
+NOTE: The trackpad will not work during install, it will be much easier to use an external mouse. If you don’t have a mouse you will still be able to navigate without one. Here are the controls you need to know:((
 
 SEARCH KEY: Opens up the application search, type in the name of an application, hit tab, select it with the arrow keys and hit enter.
 
@@ -19,7 +19,8 @@ ENTER: Confirm a selection (use this on on `continue` and `ok` selections)
 ALT+D: Selects the search bar in Firefox and allows you to type an address or a google search. (helpful if you are trying to pull up this guide).
 
 ALT+TAB: Switches between windows. (Also useful for switching between the installer and this guide).
-
+***
+## 1.1 Installation
 Start the installer.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-19-41.png)
@@ -74,19 +75,21 @@ You should now move to the bottom of the window where it says `Device for boot l
 
 When you have completed these steps, click `Install Now`on the bottom right of the window. Click `continue` when prompted and continue the installation as normal.
 
-When the installation is finished, turn off your Chromebook and turn it back on. Press `Escape` when prompted and select your newly created boot disk. You should now boot into Ubuntu!! :)
+When the installation is finished, turn off your Chromebook and turn it back on. Press `Escape` when prompted and select your newly created boot disk. You should now be able to boot into Ubuntu!! :)
+***
 
+## 3.2 Configuration
 When Ubuntu is booted up and you are signed in press ctrl+alt+t to open a terminal and enter the following commands:
 
-` wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-headers-4.1.1-040101_4.1.1-040101.201507030635_all.deb`
+    wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-headers-4.1.1-040101_4.1.1-040101.201507030635_all.deb
 
-`wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-headers-4.1.1-040101-generic_4.1.1-040101.201507030635_i386.deb`
+    wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-headers-4.1.1-040101-generic_4.1.1-040101.201507030635_i386.deb
 
-`wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-image-4.1.1-040101-generic_4.1.1-040101.201507030635_i386.deb`
+    wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-image-4.1.1-040101-generic_4.1.1-040101.201507030635_i386.deb
 
-`sudo dpkg -i linux-headers-4.1.1*.deb linux-image-4.1.1*.deb`
+    sudo dpkg -i linux-headers-4.1.1*.deb linux-image-4.1.1*.deb
 
 now enter
-`sudo poweroff`
+    sudo poweroff
 
 To turn off your Linux Laptop, when you boot back up your track pad will now be working. 
