@@ -35,7 +35,7 @@ You should now see a window very similar to this. `File System` should be listed
 
 Right click the unallocated space(highlighted in the image) and click `new`
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-10-22.png)  
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-10-22.png)
 
 This partition will eventually be your `boot` partition. Copy the form exactly as it is here. when everything looks right click `add`.
 
