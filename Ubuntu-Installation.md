@@ -19,7 +19,7 @@ ENTER: Confirm a selection (use this on on `continue` and `ok` selections)
 ALT+D: Selects the search bar in Firefox and allows you to type an address or a google search. (helpful if you are trying to pull up this guide).
 
 ALT+TAB: Switches between windows. (Also useful for switching between the installer and this guide).
-***
+
 ## 1.1 Installation
 Start the installer.
 
@@ -89,7 +89,6 @@ You should now move to the bottom of the window where it says `Device for boot l
 When you have completed these steps, click `Install Now`on the bottom right of the window. Click `continue` when prompted and continue the installation as normal.
 
 When the installation is finished, turn off your Chromebook and turn it back on. Press `Escape` when prompted and select your newly created boot disk. You should now be able to boot into Ubuntu!! :)
-***
 
 ## 3.2 Configuration
 When Ubuntu is booted up and you are signed in press ctrl+alt+t to open a terminal and enter the following commands seperately:
@@ -105,4 +104,6 @@ When Ubuntu is booted up and you are signed in press ctrl+alt+t to open a termin
 now enter
     sudo poweroff
 
-To turn off your Linux Laptop, when you boot back up your track pad will now be working. 
+To turn off your Linux Laptop, when you boot back up your track pad will now be working.
+
+You have completed the guide and should have a functioning Ubuntu installation installed! Good job!!:)
