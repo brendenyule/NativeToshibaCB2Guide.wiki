@@ -31,7 +31,7 @@ Remove the heat shield located at the upper section. There are six screws labele
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2977.JPG)
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2984.JPG)
-Under where screw #5 was located you will see what looks like a round silver sticker, this is what completes the write protect circuit. Scratch the stick off using your thumb nail, a small flat-head, or an exacto knife.
+Under where screw #5 was located you will see what looks like a round silver sticker, this is what completes the write protect circuit. Scratch the sticker off using your thumb nail, a small flat-head, or an exacto knife.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2993.JPG)
 It might have a little residue left on it, that is alright.
@@ -113,7 +113,7 @@ Go back to the Crosh window you were just working in.
 
 Then enter:
 
-cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh
+    cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh
 This will start the script to install SeaBios.
 
 Hit enter to pass the message about donations, consider donating.
