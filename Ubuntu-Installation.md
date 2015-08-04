@@ -51,7 +51,7 @@ Your window will now update to look like this. Notice that it says `free space` 
 Select `free space` under `/dev/mmcblk0` and then click the `+` sign located near the bottom left of the window.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2015-20-13.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2015-20-13.png)              
 Fill out the form exactly as I have it set here. Remember, if you don’t have a mouse, use the `tab` key to move between fields, the `arrow` keys to select options in field, and the `space` key to open up a dropdown menu. When everything looks right, click `ok`.
 
 
