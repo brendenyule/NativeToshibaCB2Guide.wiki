@@ -1,11 +1,11 @@
-##  2.1 Disassemble and Remove Write-Protect Jumper
+****##  2.1 Disassemble and Remove Write-Protect Jumper
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG)
 Turn your Chromebook 2 on it’s back. You will notice 8 screw holes, but there are actually 10.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2951.JPG)
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2952.JPG)
-Important! The other 2 screw hole are hidden under the rubber feet FURTHEST AWAY from the hinges, closest to the trackpad. The easiest way to remove them is with a very small flathead screwdriver. Try to push the sticky film to the side, you should be able to reuse it to stick the feet back on when you are done. 
+**Important!** The other 2 screw holes are hidden under the rubber feet **FURTHEST AWAY** from the hinges, closest to the trackpad. The easiest way to remove them is with a very small flat-head screwdriver. Try to push the sticky film to the side, you should be able to reuse it to stick the feet back on when you are done. 
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2960.JPG)
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2957.JPG)
@@ -31,7 +31,7 @@ Remove the heat shield located at the upper section. There are six screws labele
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2977.JPG)
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2984.JPG)
-Under where screw #5 was located you will see what looks like a round silver sticker, this is what completes the write protect circuit. Scratch the stick off using your thumb nail, a small flathead, or an exacto knife.
+Under where screw #5 was located you will see what looks like a round silver sticker, this is what completes the write protect circuit. Scratch the stick off using your thumb nail, a small flat-head, or an exacto knife.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2993.JPG)
 It might have a little residue left on it, that is alright.
@@ -45,10 +45,10 @@ It should now look something like this.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_3016.JPG)
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_3025.JPG)
-Replace the heat shield, and reinsert all of the screws EXCEPT SCREW #5!!
+Replace the heat shield, and reinsert all of the screws **EXCEPT SCREW #5!!**
 
 
-Place the bottom cover back on the chromebook. Make sure you insert it from the side closest to the touch pad first, making sure there is no gap between it and the touch pad. Slowly work your way back clicking the bottom into place until it is secure.
+Place the bottom cover back on the Chromebook. Make sure you insert it from the side closest to the touch pad first, making sure there is no gap between it and the touch pad. Slowly work your way back clicking the bottom into place until it is secure.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2965.JPG)
 Reinsert all 10 screws.
@@ -56,7 +56,7 @@ Reinsert all 10 screws.
 ![](![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG))
 Replace the feet.
 
-Congradulations!! The hardest part of the whole Tutorial is now out of the way!
+Congratulations!! The hardest part of the whole Tutorial is now out of the way!
 
 ## 2.2 Install SeaBIOS
 Turn on your Chromebook and log in.
@@ -108,6 +108,8 @@ Enter:
 Make a backup of your current bios, enter:
     flashrom -r bios.bin
 Go into your downloads folder, backup the file called `bios.bin` to your google drive.
+
+Go back to the Crosh window you were just working in.
 
 Then enter:
 
