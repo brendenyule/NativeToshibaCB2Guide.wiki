@@ -1,5 +1,8 @@
 ##  2.1 Disassemble and Remove Write-Protect Jumper
 
+enter:
+    This is a test
+
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG)
 Turn your Chromebook 2 on it’s back. You will notice 8 screw holes, but there are actually 10.
 
@@ -106,7 +109,7 @@ Make a backup of your current bios, enter:
 Go into your downloads folder, backup the file called `bios.bin` to your google drive.
 
 Then enter:
-    cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh
+cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh
 This will start the script to install SeaBios.
 
 Hit enter to pass the message about donations, consider donating.
