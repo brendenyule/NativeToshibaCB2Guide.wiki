@@ -64,24 +64,16 @@ THIS IS IMPORTANT. Remove the USB drive, wait a couple of seconds, and reinsert 
 ## 2.3 Unetbootin
 Close `GParted` and then switch back to the terminal, and then enter:
 
-    sudo apt-get install unetbootin
-and then enter:
-    unetbootin
-to start the program
+    sudo apt-get install usb-creator-common
+and then search for the newly installed program called `startup disk creator`
+and start it.
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-22-30.png)  
-Click the dropdown menu labeled: `== Select Distribution ==`.
+Your should now select `other` under the first box, locate the Ubuntu image that you just downloaded. The file should be located in your downloads folder.
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-23-30.png)  
-select `Ubuntu`. Then click the dropdown menu labeled: `12.04_Live` and then select `14.04_Live_x64` THIS IS IMPORTANT!! You need to select this option so you can have a 64 bit operating system!
+Under `Disk to use` select the partition that your wrote down in previous steps.
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-24-15.png)  
-Click the dropdown menu at the bottom center labeled `Drive`. Select the partition you wrote down earlier.
+Now click `Make Startup Disk`
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-25-38.png)  
-Your window should look this now, except `Drive` should be the partition you wrote down earlier. If everything looks right click `ok`.
-
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-27-00.png)  
-You should now see this window, wait for download and installation to complete!
+If all went well, you created a startup disk!
 
 [Proceed to step 2](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Remove-Write-Protect)
