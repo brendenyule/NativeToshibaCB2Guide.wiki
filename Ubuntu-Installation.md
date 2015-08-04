@@ -25,8 +25,6 @@ Start the installer.
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-19-41.png)
 Click ‘Continue’ on the bottom right.
-  
-  
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-20-09.png)
 Make sure you have enough space on the drive, and enough battery power. The process will take around thirty minutes, if your battery is anywhere close to dying PLUG IT IN, you will save yourself a lot of trouble. Having internet at this step is not required. If everything looks fine, hit ‘continue’ on the bottom right.
