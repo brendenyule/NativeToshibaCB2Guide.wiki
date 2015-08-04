@@ -131,3 +131,4 @@ You now have SeaBIOS installed! You are about halfway done with everything. It s
 ***BEFORE YOU CONTINUE***
 **When you restart your computer you will be prompted to hit `esc` and then boot into your Ubuntu Live USB. Select the `Try Ubuntu` option if you want to be able to access the internet to bring up this guide on your chromebook while you are installing.**
  
+[Proceed to step 3](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Ubuntu-Installation)
