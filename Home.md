@@ -1,4 +1,4 @@
-## DISCLAIMER: Everything described here is risky, I am not responsible for whatever happens!!
+### DISCLAIMER: Everything described here is risky, I am not responsible for whatever happens!!
 
 Welcome to the Toshiba Chromebook 2 Guide to getting Linux to run natively!
 
