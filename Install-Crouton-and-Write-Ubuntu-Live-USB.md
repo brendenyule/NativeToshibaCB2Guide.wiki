@@ -62,6 +62,7 @@ THIS IS IMPORTANT. Remove the USB drive, wait a couple of seconds, and reinsert 
 
 ## 2.3 Unetbootin
 Close `GParted` and then switch back to the terminal, and then enter:
+
 `sudo apt-get install unetbootin`
 and then enter:
 `unetbootin`
