@@ -1,4 +1,4 @@
-**  2.1 Disassemble and Remove Write-Protect Jumper
+##  2.1 Disassemble and Remove Write-Protect Jumper
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG)
 Turn your Chromebook 2 on it’s back. You will notice 8 screw holes, but there are actually 10.
@@ -58,71 +58,71 @@ Replace the feet.
 
 Congradulations!! The hardest part of the whole Tutorial is now out of the way!
 
-** 2.2 Install SeaBIOS
+## 2.2 Install SeaBIOS
 Turn on your Chromebook and log in.
 
-(BEFORE YOU CONTINUE! You can switch to the login-shell with ctrl+alt+right_arrow(f2) YOU CAN SWITCH BACK WITH ctrl+alt+left_arrow(f1))
+**(BEFORE YOU CONTINUE! You can switch to the login-shell with ctrl+alt+right_arrow(f2) YOU CAN SWITCH BACK WITH ctrl+alt+left_arrow(f1))**
 
 Press ctrl+alt+forward_arrow(f2)
 
-to switch to the login prompt and enter
-sudo su
+to switch to the login prompt and enter:
+    sudo su
 
 You will see:
-localhost login:
+`localhost login:`
 
 enter:
-`chronos`
+    chronos
 
 You should now see this prompt:
 `chronos@localhost ~ $`
 
 enter:
-`cd ~Downloads`
+    cd ~Downloads
 
 You should see the prompt:
 `Chronos@localhost ~/Downloads $ `
 
 enter:
-`sudo su`
+    sudo su
 
 You should see:
 localhost Downloads #
 
 enter:
-`flashrom --wp-disable`
+    flashrom --wp-disable
 
 you should see a couple of lines of output ending with the line:
-SUCESS
-
-Make a backup of your current bios, enter:
-`flashrom -r bios.bin`
-
-localhost Downloads # flashrom -r bios.bin
+`SUCESS`
 
 Switch back to Chrome using `ctrl+alt+left_arrow(f1)`
-Go into your downloads folder, backup the file called `bios.bin` to your google drive.
 
 Press `ctrl+alt+t` to bring up a crosh shell.
 Enter:
-`shell`
+    shell
+
+Make a backup of your current bios, enter:
+    flashrom -r bios.bin
+Go into your downloads folder, backup the file called `bios.bin` to your google drive.
+
 Then enter:
-`cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh`
+    cd; rm -f flash_chromebook_rom.sh; curl -k -L -O https://johnlewis.ie/flash_chromebook_rom.sh; sudo -E bash flash_chromebook_rom.sh
 This will start the script to install SeaBios.
-Hit enter to pass the message about donations, please consider donating.
 
-Press 2 to install the bios, get rid of scary boot screen, and remove chrome os
+Hit enter to pass the message about donations, consider donating.
 
-Repeat the requested message exactly, to confirm the bios flash
+Press `2` to install the bios, get rid of scary boot screen, and remove Chrome OS.
+
+Repeat the requested message exactly, to confirm the BIOS flash.
 
 You should see:
 `SUCCESS
 
-INFO: Good, your swanky's BOOT_STUB slot was written successfully.
+`INFO: Good, your swanky's BOOT_STUB slot was written successfully.
 You can hopefully, safely reboot!`
 
-You now have Seabios installed! You are about halfway done with everything. It should be pretty smooth sailing from here.
+You now have SeaBIOS installed! You are about halfway done with everything. It should be pretty smooth sailing from here.
 
 ***BEFORE YOU CONTINUE***
-When you restart your computer you will be prompted to hit `esc` and then boot into your Ubuntu Live USB. Select the `Try Ubuntu` option if you want to be able to access the internet to bring up this guide on your chromebook while you are installing.
+**When you restart your computer you will be prompted to hit `esc` and then boot into your Ubuntu Live USB. Select the `Try Ubuntu` option if you want to be able to access the internet to bring up this guide on your chromebook while you are installing.**
  
