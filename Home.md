@@ -13,13 +13,17 @@ Now that we have that out of the way, you should know the good and the bad.
 
 The good:
 * Native Linux!
-* Fully functional
+* Mostly Fully functional
+* Same performance as Chrome OS!
 
 The bad:
 * Initial boot select is similar to the OS Verification screen on Chrome OS, can press `~` to skip it.
-* Slightly slower boot times, still very fast
+* Slightly slower boot time, still very fast(Chrome OS had ridiculous boot times)
 * Need to have a USB connected on every boot
+* I don't have audio working yet, it is supposed to be a simple fix though. I messaged some people and hopefully get back soon. Should be some simple commands to fix it, I will look into it after I complete this tutorial. Expect updates!
 
 This tutorial is long, but it is very easy. I would say you could probably finish the whole process in an hour or two. Faster if you are quick, and even faster if you already have some of these steps completed.
+
+If this tutorial helps you, think about following me or starring this project. A popular Github would look good on my resume:)
 
 [Proceed to step 1](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Install-Crouton-and-Write-Ubuntu-Live-USB)
