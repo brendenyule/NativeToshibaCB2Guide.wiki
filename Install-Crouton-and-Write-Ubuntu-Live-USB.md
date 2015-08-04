@@ -61,7 +61,7 @@ Take note  of the field labeled `partition` for the `ubuntu` partition we create
 
 THIS IS IMPORTANT. Remove the USB drive, wait a couple of seconds, and reinsert the USB drive.
 
-## 2.3 Unetbootin
+## 2.3 Startup Disk Creator
 Close `GParted` and then switch back to the terminal, and then enter:
 
     sudo apt-get install usb-creator-common
