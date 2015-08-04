@@ -55,35 +55,35 @@ Select `free space` under `/dev/mmcblk0` and then click the `+` sign located nea
 Fill out the form exactly as I have it set here. Remember, if you don’t have a mouse, use the `tab` key to move between fields, the `arrow` keys to select options in field, and the `space` key to open up a dropdown menu. When everything looks right, click `ok`.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-26-33.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-26-33.png)  
 You should now see a new entry under `free space` that has the type `swap`.
  
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-26-49.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-26-49.png)  
 Select `free space` once again and then click the `+` button near the bottom left of the window.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-28-01.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-28-01.png)  
 You should now see this window, the `size` field will be filled automatically, you won’t need to change this. Fill out the the rest of the form exactly as it appears in the image. The mount point should be `/` don’t be confused by my cursor in the image. When everything looks right, click `ok`.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-28-29.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-28-29.png)  
 You should now see a new entry that has the type `ext4` and the Mount point `/`.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-34-39.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-34-39.png)  
 Now select the partition on your USB that you created for booting earlier. Click the `change` button near the bottom left.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-35-05.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-35-05.png)  
 Again, the `size` field should be filled in automatically. Change the rest of the fields to match the image. When everything looks right click `ok`.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-36-08.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-36-08.png)  
 The partition that you want to boot from should now have the Type `ext4` and the Mount point `/boot`.
 
 
-![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-36-25.png)
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/install/Screenshot%20from%202015-08-03%2014-36-25.png)  
 You should now move to the bottom of the window where it says `Device for boot loader installation:` Enter the drop down menu and select the partition that you just marked for boot.
 
 When you have completed these steps, click `Install Now`on the bottom right of the window. Click `continue` when prompted and continue the installation as normal.
