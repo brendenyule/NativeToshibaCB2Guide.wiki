@@ -64,12 +64,14 @@ Turn on your Chromebook and log in.
 **BEFORE YOU CONTINUE! You can switch to the login-shell with ctrl+alt+right_arrow(f2) YOU CAN SWITCH BACK WITH ctrl+alt+left_arrow(f1)**
 
 Press `ctrl+alt+forward_arrow(f2)` to switch to the login prompt and enter:
+
     sudo su
 
 You will see:
 `localhost login:`
 
 enter:
+
     chronos
 
 You should now see this prompt:
