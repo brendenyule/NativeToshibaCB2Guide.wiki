@@ -1,4 +1,4 @@
-****##  2.1 Disassemble and Remove Write-Protect Jumper
+##  2.1 Disassemble and Remove Write-Protect Jumper
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG)
 Turn your Chromebook 2 on it’s back. You will notice 8 screw holes, but there are actually 10.
