@@ -26,8 +26,8 @@ The bad:
 ### DISCLAIMERS: 
 **Everything described here is risky, I am not responsible for whatever happens!!**
 
-**If you flash SeaBIOS you will not be able to run ChromeOS again until you reflash your original BIOS.**
-
+**If you flash SeaBIOS you will not be able to run ChromeOS.**
+**Read all of the warnings [here](https://johnlewis.ie/custom-chromebook-firmware/rom-download/)**
 **Some USB Drives might not work for booting, have a backup plan!!**
 ***
 This tutorial is long, but it is very easy. I would say you could probably finish the whole process in an hour or two. Faster if you are quick, and even faster if you already have some of these steps completed.
