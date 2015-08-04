@@ -6,20 +6,20 @@ press `ctrl+alt+t` to open a terminal.
 type `shell` and hit enter.
 
 Now enter:
-`sudo sh ~/Downloads/crouton -t xfce`
+    sudo sh ~/Downloads/crouton -t xfce
 To download Crouton. Enter a username and password when prompted.
 
 When installation is completed, enter your crouton by entering:
-`sudo startxfce4`
+    sudo startxfce4
 and enter your password when prompted. 
 
 ## 1.2 GParted
 When you enter Crouton press ctrl+alt+t to open up a terminal. Enter:
-`sudo apt-get install gparted`
+    sudo apt-get install gparted
 Your password will be the same one you just created.
 
 when installation is complete enter:
-`sudo gparted`
+    sudo gparted
 to start gparted.
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2016-26-36.png)
 
@@ -63,9 +63,9 @@ THIS IS IMPORTANT. Remove the USB drive, wait a couple of seconds, and reinsert 
 ## 2.3 Unetbootin
 Close `GParted` and then switch back to the terminal, and then enter:
 
-`sudo apt-get install unetbootin`
+    sudo apt-get install unetbootin
 and then enter:
-`unetbootin`
+    unetbootin
 to start the program
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/liveusb/Screenshot%20from%202015-08-03%2018-22-30.png)
