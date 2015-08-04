@@ -21,3 +21,5 @@ The bad:
 * Need to have a USB connected on every boot
 
 This tutorial is long, but it is very easy. I would say you could probably finish the whole process in an hour or two. Faster if you are quick, and even faster if you already have some of these steps completed.
+
+[Proceed to step 1](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Install-Crouton-and-Write-Ubuntu-Live-USB)
