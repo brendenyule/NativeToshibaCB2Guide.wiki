@@ -121,10 +121,11 @@ Press `2` to install the bios, get rid of scary boot screen, and remove Chrome O
 Repeat the requested message exactly, to confirm the BIOS flash.
 
 You should see:
-`SUCCESS
 
-`INFO: Good, your swanky's BOOT_STUB slot was written successfully.
-You can hopefully, safely reboot!`
+    SUCCESS
+
+    INFO: Good, your swanky's BOOT_STUB slot was written successfully.
+    You can hopefully, safely reboot!
 
 You now have SeaBIOS installed! You are about halfway done with everything. It should be pretty smooth sailing from here.
 
