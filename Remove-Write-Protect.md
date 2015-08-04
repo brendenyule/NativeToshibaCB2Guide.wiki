@@ -1,8 +1,8 @@
-##  2.1 Disassemble and Remove Write-Protect Jumper
 
 enter:  
     This is a test
     
+##  2.1 Disassemble and Remove Write-Protect Jumper
 
 
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2929.JPG)
