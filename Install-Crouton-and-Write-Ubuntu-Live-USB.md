@@ -62,18 +62,6 @@ Take note  of the field labeled `partition` for the `ubuntu` partition we create
 THIS IS IMPORTANT. Remove the USB drive, wait a couple of seconds, and reinsert the USB drive.
 
 ## 2.3 Startup Disk Creator
-Close `GParted` and then switch back to the terminal, and then enter:
-
-    sudo apt-get install usb-creator-common
-and then search for the newly installed program called `startup disk creator`
-and start it.
-
-Your should now select `other` under the first box, locate the Ubuntu image that you just downloaded. The file should be located in your downloads folder.
-
-Under `Disk to use` select the partition that your wrote down in previous steps.
-
-Now click `Make Startup Disk`
-
-If all went well, you created a startup disk!
+**I am currently working on this step, it has some errors, will be updated soon :)**
 
 [Proceed to step 2](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Remove-Write-Protect)
