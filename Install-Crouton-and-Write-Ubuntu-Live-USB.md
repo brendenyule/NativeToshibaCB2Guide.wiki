@@ -13,7 +13,7 @@ When installation is completed, enter your crouton by entering:
 `sudo startxfce4`
 and enter your password when prompted. 
 
-## 2.2 GParted
+## 1.2 GParted
 When you enter Crouton press ctrl+alt+t to open up a terminal. Enter:
 `sudo apt-get install gparted`
 Your password will be the same one you just created.
@@ -60,6 +60,7 @@ Take note  of the field labeled `partition` for the `ubuntu` partition we create
 
 THIS IS IMPORTANT. Remove the USB drive, wait a couple of seconds, and reinsert the USB drive.
 
+## 2.3 Unetbootin
 Close `GParted` and then switch back to the terminal, and then enter:
 `sudo apt-get install unetbootin`
 and then enter:
