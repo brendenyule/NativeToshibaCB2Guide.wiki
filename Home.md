@@ -20,7 +20,7 @@ The bad:
 * Initial boot select is similar to the OS Verification screen on Chrome OS, can press `~` to skip it.
 * Slightly slower boot time, still very fast(Chrome OS had ridiculous boot times)
 * Need to have a USB connected on every boot
-* I don't have audio working yet, it is supposed to be a simple fix though. I messaged some people and hopefully they get back soon. Should be some simple commands to fix it, I will look into it after I complete this tutorial. Expect updates!
+* Audio isn't working yet.
 
 ***
 ### DISCLAIMERS: 
