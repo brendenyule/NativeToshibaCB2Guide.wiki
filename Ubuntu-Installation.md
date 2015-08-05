@@ -91,7 +91,7 @@ When you have completed these steps, click `Install Now`on the bottom right of t
 When the installation is finished, turn off your Chromebook and turn it back on. Press `Escape` when prompted and select your newly created boot disk. You should now be able to boot into Ubuntu!! :)
 
 ## 3.2 Configuration
-When Ubuntu is booted up and you are signed in press ctrl+alt+t to open a terminal and enter the following commands seperately:
+When Ubuntu is booted up and you are signed in search for `update` and start the updater, when all updates are installed press ctrl+alt+t to open a terminal and enter the following commands separately:
 
     wget http://kernel.ubuntu.com/~kernel-ppa/mainline/v4.1.1-unstable/linux-headers-4.1.1-040101_4.1.1-040101.201507030635_all.deb
 
