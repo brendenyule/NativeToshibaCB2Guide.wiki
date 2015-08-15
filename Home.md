@@ -15,11 +15,11 @@ The good:
 * Native Linux!
 * Mostly Fully functional
 * Same performance as Chrome OS!
+* Can boot from eMMC (internal SSD flash), SD card or USB.
 
 The bad:
 * Initial boot select is similar to the OS Verification screen on Chrome OS, can press `~` to skip it.
 * Slightly slower boot time, still very fast(Chrome OS had ridiculous boot times)
-* Need to have a USB connected on every boot
 * Audio isn't working out of the box. You can transfer your asound.state file from Chrome OS (before Linux installation) to your Linux to get audio working. See here for more info: https://plus.google.com/+JamesFuBEEFCAKE/posts/Tf4Pc5Z8reH
 
 ***
