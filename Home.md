@@ -26,7 +26,7 @@ The bad:
 ### DISCLAIMERS: 
 **Everything described here is risky, I am not responsible for whatever happens!!**
 
-**If you flash SeaBIOS you will not be able to run ChromeOS.**
+**If you flash SeaBIOS you will not be able to run ChromeOS until flashing it back.**
 **Read all of the warnings [here](https://johnlewis.ie/custom-chromebook-firmware/rom-download/)**  
 **Some USB Drives might not work for booting, have a backup plan!!**
 ***
