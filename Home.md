@@ -16,11 +16,11 @@ The good:
 * Mostly Fully functional
 * Same performance as Chrome OS!
 * Can boot from eMMC (internal SSD flash), SD card or USB.
+* To get working audio do this: https://johnlewis.ie/procedure-to-get-sound-working-in-fedora-22-on-asus-c300-chromebook/
 
 The bad:
 * Initial boot select is similar to the OS Verification screen on Chrome OS, can press `~` to skip it.
 * Slightly slower boot time, still very fast(Chrome OS had ridiculous boot times)
-* Audio isn't working out of the box. You can transfer your asound.state file from Chrome OS (before Linux installation) to your Linux to get audio working. See here for more info: https://plus.google.com/+JamesFuBEEFCAKE/posts/Tf4Pc5Z8reH
 
 ***
 ### DISCLAIMERS: 
