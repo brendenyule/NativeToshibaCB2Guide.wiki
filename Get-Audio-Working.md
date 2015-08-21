@@ -8,7 +8,7 @@ Download this asound file (https://www.dropbox.com/s/gb9mhd0z4356n81/asound.stat
 
 sudo mv Downloads/asound.state /var/lib/alsa/asound.state
 
-sudo gedit /usr/share/pulseaudio/alsa-mixer/paths/analog-output-headphones.con
+sudo gedit /usr/share/pulseaudio/alsa-mixer/paths/analog-output-headphones.conf
 
 look for [Element Speaker] switch = off volume = off
 
