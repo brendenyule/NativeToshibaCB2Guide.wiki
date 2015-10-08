@@ -2,15 +2,15 @@ Click this link to download the files you will need:
 https://kernel.googlesource.com/pub/scm/linux/kernel/git/firmware/linux-firmware/+archive/refs/heads/master/intel.tar.gz
 
 In your terminal, navigate to the directory you downloaded the file. By default you would enter:
-sudo tar -xvf ~/Downloads/linux-firmware-refs-heads-master-intel.tar.gz -C /lib/firmware/intel/
+`sudo tar -xvf ~/Downloads/linux-firmware-refs-heads-master-intel.tar.gz -C /lib/firmware/intel/`
 
-enter: `sudo alsa force-unload`
+Enter: `sudo alsa force-unload`
 
 Download this asound file: https://www.dropbox.com/s/gb9mhd0z4356n81/asound.state?dl=0 (from James Fu)
 
-sudo mv ~/Downloads/asound.state /var/lib/alsa/asound.state
+Enter: `sudo mv ~/Downloads/asound.state /var/lib/alsa/asound.state`
 
-sudo gedit /usr/share/pulseaudio/alsa-mixer/paths/analog-output-headphones.conf
+Enter: sudo gedit /usr/share/pulseaudio/alsa-mixer/paths/analog-output-headphones.conf
 
 look for: [Element Speaker] switch = off volume = off
 
