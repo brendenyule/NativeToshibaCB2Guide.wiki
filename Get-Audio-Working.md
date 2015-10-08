@@ -4,7 +4,7 @@ https://kernel.googlesource.com/pub/scm/linux/kernel/git/firmware/linux-firmware
 In your terminal, navigate to the directory you downloaded the file. By default you would enter:
 sudo tar -xvf ~/Downloads/linux-firmware-refs-heads-master-intel.tar.gz -C /lib/firmware/intel/
 
-enter: sudo alsa force-unload
+enter: `sudo alsa force-unload`
 
 Download this asound file: https://www.dropbox.com/s/gb9mhd0z4356n81/asound.state?dl=0 (from James Fu)
 
