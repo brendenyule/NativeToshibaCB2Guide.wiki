@@ -13,7 +13,7 @@ Now that we have that out of the way, you should know the good and the bad.
 
 The good:
 * Native Linux!
-* Mostly Fully functional
+* Fully functional
 * Same performance as Chrome OS!
 * Can boot from eMMC (internal SSD flash), SD card or USB.
 
