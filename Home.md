@@ -16,7 +16,6 @@ The good:
 * Mostly Fully functional
 * Same performance as Chrome OS!
 * Can boot from eMMC (internal SSD flash), SD card or USB.
-* To get working audio do this: https://johnlewis.ie/procedure-to-get-sound-working-in-fedora-22-on-asus-c300-chromebook/
 
 The bad:
 * Initial boot select is similar to the OS Verification screen on Chrome OS, can press `~` to skip it.
