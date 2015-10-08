@@ -18,7 +18,6 @@ The good:
 * Can boot from eMMC (internal SSD flash), SD card or USB.
 
 The bad:
-* Initial boot select is similar to the OS Verification screen on Chrome OS, can press `~` to skip it.
 * Slightly slower boot time, still very fast(Chrome OS had ridiculous boot times)
 
 ***
