@@ -39,3 +39,5 @@ name: Volume Mute
 command: xdotool key XF86AudioMute
 
 Click where it says "Disabled" and then hit the key you want to bind(i.e., the key with the volume up icon for volume up) for each configuration.
+
+Source for info: http://askubuntu.com/questions/174770/is-there-a-way-to-set-a-hotkey-to-change-screen-brightness
