@@ -1,18 +1,7 @@
-## 1.1 Installing Crouton
-Download this file: https://goo.gl/fd3zc
+## 1 Create an Ubuntu Live USB
 
-press `ctrl+alt+t` to open a terminal.
+You have a couple options for doing this. If you are using windows, a popular choice is Unetbootin: https://unetbootin.github.io/
 
-type `shell` and hit enter.
+Most USB drives should work, just make sure you choose Ubuntu x64 from the drop-down menu. Unetbootin should take care of setting everything up for you.
 
-Now enter:
-
-    sudo sh ~/Downloads/crouton -t xfce
-To download Crouton. Enter a username and password when prompted.
-
-When installation is completed, enter your crouton by entering:
-
-    sudo startxfce4
-and enter your password when prompted. 
-
-## Create an Ubuntu installation USB
+[Step 2](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Remove-Write-Protect)
