@@ -48,6 +48,6 @@ now enter
 
 To turn off your Linux Laptop, when you boot back up your track pad will now be working.
 
-You have completed the guide and should have a functioning Ubuntu installation installed! Good job!!:)
+You should have a functioning Ubuntu installation! Good job!!:)
 
 [Setup Audio](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Get-Audio-Working)
