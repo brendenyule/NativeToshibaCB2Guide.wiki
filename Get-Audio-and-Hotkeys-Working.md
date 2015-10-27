@@ -22,20 +22,20 @@ Now reboot your machine, audio should now be working!:)
 enter `sudo apt-get install xdotool`
 Open "Keyboard" settings app, go to Shortcut tab, click Custom Shortcut, then the little + button to add a shortcut.
 
-name: Brightness Up
+name: Brightness Up  
 command: xdotool key XF86MonBrightnessUp
 and another:
 
-name: Brightness Down
+name: Brightness Down  
 command: xdotool key XF86MonBrightnessDown
 
-name: Volume Up
+name: Volume Up  
 command: xdotool key XF86AudioRaiseVolume
 
-name: Volume Down
+name: Volume Down  
 command: xdotool key XF86AudioLowerVolume
 
-name: Volume Mute
+name: Volume Mute  
 command: xdotool key XF86AudioMute
 
 Click where it says "Disabled" and then hit the key you want to bind(i.e., the key with the volume up icon for volume up) for each configuration.
