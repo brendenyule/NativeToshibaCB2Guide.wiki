@@ -23,6 +23,11 @@ Pull it off under the SD card.
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2944.JPG)
 Pull it off under the USB port. You should now be able to easily pull the whole bottom off, it should come off with relative ease, don’t force it!
 
+### !!IMPORTANT!! ONLY DO THE BELOW STEP IF YOU HAVE THE 2015 i3 model !!IMPORTANT
+![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/iR9sARf.jpg)
+Remove this screw. Proceed to reassemble the computer. Start at the step (Place the bottom cover back on the Chromebook.).
+### !!IMPORTANT!! ONLY DO THE BELOW STEP IF YOU HAVE THE 2015 i3 model !!IMPORTANT
+
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/IMG_2967.JPG)
 Place the bottom to the side. The inside of the Chromebook will look like this.
 
