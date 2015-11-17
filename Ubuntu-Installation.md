@@ -50,4 +50,4 @@ To turn off your Linux Laptop, when you boot back up your track pad will now be 
 
 You should have a functioning Ubuntu installation! Good job!!:)
 
-[Setup Audio](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Get-Audio-Working)
+[Setup Audio](https://github.com/brendenyule/NativeToshibaCB2Guide/wiki/Get-Audio-and-Hotkeys-Working)
