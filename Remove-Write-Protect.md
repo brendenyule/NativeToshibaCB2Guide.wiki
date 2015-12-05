@@ -25,7 +25,7 @@ Pull it off under the USB port. You should now be able to easily pull the whole 
 
 ### !!IMPORTANT!! ONLY DO THE BELOW STEP IF YOU HAVE THE 2015 i3 model !!IMPORTANT
 ![](https://github.com/brendenyule/NativeToshibaCB2Guide/blob/master/img/iR9sARf.jpg)
-Remove this screw. Proceed to reassemble the computer. Start at the step (Place the bottom cover back on the Chromebook.).
+Remove this screw and the adhesive ring of conductive material around the screw hole that completes the circuit across the two semi-circular contacts below it. Proceed to reassemble the computer. Start at the step (Place the bottom cover back on the Chromebook.).
 ### !!IMPORTANT!! ONLY DO THE ABOVE STEP IF YOU HAVE THE 2015 i3 model !!IMPORTANT
 
 
