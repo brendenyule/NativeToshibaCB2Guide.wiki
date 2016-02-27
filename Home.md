@@ -1,3 +1,5 @@
+**UPDATE: The current Ubuntu kernel breaks touch-pad support**
+
 Welcome to the Toshiba Chromebook 2 Guide to getting Linux to run natively!
 
 Before you continue, you will need:
