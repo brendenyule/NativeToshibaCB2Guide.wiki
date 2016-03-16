@@ -2,7 +2,7 @@ Click this link to download the files you will need:
 https://kernel.googlesource.com/pub/scm/linux/kernel/git/firmware/linux-firmware/+archive/refs/heads/master/intel.tar.gz
 
 In your terminal, navigate to the directory you downloaded the file. By default you would enter:
-`sudo tar -xvf ~/Downloads/linux-firmware-refs-heads-master-intel.tar.gz -C /lib/firmware/intel/`
+`sudo tar -xvf ~/Downloads/linux-firmware-refs_heads_master-intel.tar.gz -C /lib/firmware/intel/`
 
 Enter: `sudo alsa force-unload`
 
@@ -24,7 +24,6 @@ Open "Keyboard" settings app, go to Shortcut tab, click Custom Shortcut, then th
 
 name: Brightness Up  
 command: xdotool key XF86MonBrightnessUp
-and another:
 
 name: Brightness Down  
 command: xdotool key XF86MonBrightnessDown
