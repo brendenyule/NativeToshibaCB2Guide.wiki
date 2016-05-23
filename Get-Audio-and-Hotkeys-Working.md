@@ -11,6 +11,7 @@ Download this asound file: https://www.dropbox.com/s/gb9mhd0z4356n81/asound.stat
 Enter: `sudo mv ~/Downloads/asound.state /var/lib/alsa/asound.state`
 
 Enter: sudo gedit /usr/share/pulseaudio/alsa-mixer/paths/analog-output-headphones.conf
+
 There is a danger to running sudo gedit if gedit has not be run previously. Root may become the owner of any newly created directories under your personal account from ~/.config/ down by doing this.  The safer method is to use either 
     sudoedit /usr/share/pulseaudio/alsa-mixer/paths/analog-output-headphones.conf
 or
